@@ -101,7 +101,7 @@ flowchart TD
 - [48. Multi-tenancy and row-level security](#48-multi-tenancy-and-row-level-security)
 - [49. API keys and machine-to-machine access](#49-api-keys-and-machine-to-machine-access)
 
-**Part 8: The React side**
+**Part 8: The front-end side**
 
 - [50. Knowing who is signed in: AuthProvider and useAuth](#50-knowing-who-is-signed-in-authprovider-and-useauth)
 - [51. Protecting routes in the browser](#51-protecting-routes-in-the-browser)
@@ -151,7 +151,7 @@ flowchart LR
     OP -.-> AZ
 ```
 
-__How this tutorial is organized:__ it follows the life of an account. Part 1 gives the vocabulary and the threat picture. Part 2 covers creating an account and signing in. Part 3 covers staying signed in (sessions, cookies, JWT, refresh tokens). Part 4 is the complete __forgot-password workflow__. Part 5 hardens the front door. Part 6 goes beyond passwords (MFA, passkeys, magic links, "Sign in with Google", SSO). Part 7 is authorization. Part 8 shows how a React app consumes all of this. Part 9 covers running it in production. The sections build on each other, but each one is written so you can also read it alone.
+__How this tutorial is organized:__ it follows the life of an account. Part 1 gives the vocabulary and the threat picture. Part 2 covers creating an account and signing in. Part 3 covers staying signed in (sessions, cookies, JWT, refresh tokens). Part 4 is the complete __forgot-password workflow__. Part 5 hardens the front door. Part 6 goes beyond passwords (MFA, passkeys, magic links, "Sign in with Google", SSO). Part 7 is authorization. Part 8 shows how a front end consumes all of this (React is the example, the ideas apply to any front-end technology). Part 9 covers running it in production. The sections build on each other, but each one is written so you can also read it alone.
 
 __The stack used in the examples:__
 
@@ -5800,9 +5800,9 @@ __In any language:__ random key with a prefix, stored as a hash, shown once, sco
 
 ---
 
-## Part 8: The React side
+## Part 8: The front-end side
 
-The server decides everything that matters. The front end has three jobs: __know__ whether and who the user is, __guard__ the screens that need a sign-in, and __talk__ to the API correctly. Done well, the React code is small, boring and free of secrets. The examples use React 19 and React Router 7 (imported from `react-router`), but the ideas port to Vue, Svelte, Angular or plain pages.
+The server decides everything that matters. The front end has three jobs: __know__ whether and who the user is, __guard__ the screens that need a sign-in, and __talk__ to the API correctly. Done well, the front-end code is small, boring and free of secrets. These jobs are the same in any front-end technology. React is only the __example__ used here (React 19 and React Router 7, imported from `react-router`): the same ideas, a place that holds the session state, a guard in front of protected screens and one careful API client, map directly onto Vue, Svelte, Angular, Solid or plain pages, and only the syntax changes.
 
 ### 50. Knowing who is signed in: AuthProvider and useAuth
 
@@ -7972,7 +7972,7 @@ setInterval(() => {
 }
 ```
 
-Versions move on. Take the current ones from npm, and run the tests after every upgrade. The React side adds `react`, `react-dom`, `react-router`, `@simplewebauthn/browser` and `qrcode.react`.
+Versions move on. Take the current ones from npm, and run the tests after every upgrade. The front-end side of the examples (React) adds `react`, `react-dom`, `react-router`, `@simplewebauthn/browser` and `qrcode.react`.
 
 | Variable | Used for | Section |
 |---|---|---|
