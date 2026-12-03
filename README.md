@@ -1,7 +1,7 @@
 # Behind the login
 *Essential notes by Renato Lins*
 
-![Repository Banner](./banner/banner.png)
+![Repository Banner](./banner/repo_banner.png)
 
 A login form looks like the simplest screen of an application: two fields and a button. Behind that button sits one of the most security-critical systems you will ever build or integrate: password storage, sessions, tokens, email delivery, rate limiting, password recovery, multi-factor authentication, third-party identity providers, and the rules that decide what each person is allowed to do once they are in. When it works, nobody notices. When it fails, the headline is a data breach.
 
