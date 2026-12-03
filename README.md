@@ -1,6 +1,8 @@
 # Behind the login
 *Essential notes by Renato Lins*
 
+![Repository Banner](./banner/banner.png)
+
 A login form looks like the simplest screen of an application: two fields and a button. Behind that button sits one of the most security-critical systems you will ever build or integrate: password storage, sessions, tokens, email delivery, rate limiting, password recovery, multi-factor authentication, third-party identity providers, and the rules that decide what each person is allowed to do once they are in. When it works, nobody notices. When it fails, the headline is a data breach.
 
 This tutorial walks through all of it, piece by piece: what each part is, why it exists, how it fails in the real world, and how to build it properly. It is written for developers who can already build a web application and want to understand what a __professional and modern__ login really involves, including the workflow everyone eventually needs: __"Forgot password?"__
